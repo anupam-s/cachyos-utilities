@@ -17,4 +17,22 @@ This repository contains battle-tested scripts and utilities designed to enhance
 
 
 ## 🚀 Quick Start
+### Audio Output Toggle
+Switch between all your audio devices instantly:
+```
+curl -sSL https://raw.githubusercontent.com/anupam-s/cachyos-utilities/main/scripts/audio/audio_output_toggle_installer.sh | sudo bash
+```
+After installation:
+- **Terminal**: `audio_output_toggle`
+- **GUI**: Search "Audio Output Toggle" in Application Launcher
+- **Taskbar**: Pin to Task Manager for one-click switching
 
+
+## 📋 Requirements
+
+- **OS**: CachyOS Linux (primary testing platform)
+- **Desktop**: KDE Plasma (recommended for taskbar integration)
+- **Audio**: PulseAudio or PipeWire
+- **Shell**: Bash
+
+*Note: Should work on most Arch-based distributions*
