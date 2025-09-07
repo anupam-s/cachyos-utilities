@@ -27,6 +27,14 @@ After installation:
 - **GUI**: Search "Audio Output Toggle" in Application Launcher
 - **Taskbar**: Pin to Task Manager for one-click switching
 
+## ✨ Features
+
+### 🎧 Audio Output Toggle
+- 🔄 **Instant switching** - Cycle through headphones, HDMI, Bluetooth
+- 🖱️ **KDE taskbar integration** - One-click button
+- 🎵 **Smart detection** - Friendly device names (🎧 Headphones, 🔊 Monitor, 🎵 Bluetooth)
+- 📱 **Stream migration** - Automatically moves playing audio
+
 
 ## 📋 Requirements
 
